@@ -8,7 +8,7 @@
 
 基于 Vite+ · Vue 3 · Nuxt UI 的开源企业前端底座，向多语言服务端框架延伸
 
-[tagtag/ui](https://github.com/tagtag-dev/ui) · [tagtag/admin](https://github.com/tagtag-dev/ui/tree/main/apps/admin) · [tagtag.cn](https://tagtag.cn) · [tagtag.dev](https://tagtag.dev)
+  [tagtag.cn](https://tagtag.cn) · [tagtag.dev](https://tagtag.dev)
 
 </div>
 
