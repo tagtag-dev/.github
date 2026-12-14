@@ -1,12 +1,53 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+<img src="https://github.com/tagtag-dev.png" width="88" height="88" alt="tagtag-dev" />
 
-**Here are some ideas to get you started:**
+# tagtag/ui
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+**企业级前端，从可交付的骨架开始。**&#8203;
+
+基于 Vite+ · Vue 3 · Nuxt UI 的开源企业前端底座，向多语言服务端框架延伸
+
+[仓库](https://github.com/tagtag-dev/ui) · [tagtag.cn](https://tagtag.cn) · [tagtag.dev](https://tagtag.dev) · [问题反馈](https://github.com/tagtag-dev/ui/issues)
+
+</div>
+
+---
+
+## 我们在做什么
+
+企业应用的骨架高度相似：应用外壳、鉴权、菜单、标签页、主题、表单与数据视图。tagtag 把这些重复劳动收拢成一套可组合的包，让团队从第一天就拥有能交付的产品，而不是从零搭布局。
+
+`tagtag/ui` 是这一切的起点：一个 pnpm monorepo，提供 Vite 与 Nuxt 两种接入方式，组件统一支持 `ui` / `class` / slots 覆写。
+
+## 现在与接下来
+
+| 能力 | 说明 | 状态 |
+| --- | --- | --- |
+| **tagtag/ui** | 运行时、组件库、设计令牌、门户与企业后台 | 已开源 |
+| **admin** | 基于 tagtag/ui 的开箱即用后台应用 | 开发中 |
+| **服务端基础框架** | Java / Rust / Go / Python，与前端共享权限、菜单与接口约定 | 规划中 |
+
+> 路线图不设日期，进展以仓库 Issues 与 Release 为准。欢迎参与讨论优先级。
+
+## 技术底座
+
+`Vite+` · `Vue 3` · `TypeScript` · `Nuxt UI 4` · `Tailwind CSS 4` · `Pinia` · `Vue Router`
+
+## 设计原则
+
+- **语义令牌优先**：基于 Nuxt UI 扩展，不另起设计体系
+- **可组合、可透传**：组件统一支持 `ui` / `class` / slots 覆写
+- **默认可用，渐进增强**：开箱即跑的演示，也能接真实后端
+- **可访问性是底线**：键盘导航与 ARIA 不缺席
+
+## 参与贡献
+
+欢迎 Issue 与 PR。提交前请确保 `pnpm check` 与 `pnpm test` 通过。
+
+## 联系
+
+- 组织主页：https://github.com/tagtag-dev
+- 问题与建议：https://github.com/tagtag-dev/ui/issues
+
+<div align="center"><sub>Built with care by tagtag-dev</sub></div>
