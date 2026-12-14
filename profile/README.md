@@ -2,13 +2,13 @@
 
 <img src="https://github.com/tagtag-dev.png" width="88" height="88" alt="tagtag-dev" />
 
-# tagtag/ui
+# tagtag
 
 **企业级前端，从可交付的骨架开始。**&#8203;
 
 基于 Vite+ · Vue 3 · Nuxt UI 的开源企业前端底座，向多语言服务端框架延伸
 
-[仓库](https://github.com/tagtag-dev/ui) · [tagtag.cn](https://tagtag.cn) · [tagtag.dev](https://tagtag.dev) · [问题反馈](https://github.com/tagtag-dev/ui/issues)
+[tagtag/ui](https://github.com/tagtag-dev/ui) · [tagtag/admin](https://github.com/tagtag-dev/ui/tree/main/apps/admin) · [tagtag.cn](https://tagtag.cn) · [tagtag.dev](https://tagtag.dev)
 
 </div>
 
@@ -18,14 +18,19 @@
 
 企业应用的骨架高度相似：应用外壳、鉴权、菜单、标签页、主题、表单与数据视图。tagtag 把这些重复劳动收拢成一套可组合的包，让团队从第一天就拥有能交付的产品，而不是从零搭布局。
 
-`tagtag/ui` 是这一切的起点：一个 pnpm monorepo，提供 Vite 与 Nuxt 两种接入方式，组件统一支持 `ui` / `class` / slots 覆写。
+## 项目
 
-## 现在与接下来
+| 项目 | 说明 |
+| --- | --- |
+| [tagtag/ui](https://github.com/tagtag-dev/ui) | 前端底座：运行时、组件库、设计令牌，Vite 与 Nuxt 双接入 |
+| [tagtag/admin](https://github.com/tagtag-dev/ui/tree/main/apps/admin) | 基于 tagtag/ui 的完整应用：门户工作台 + 企业后台 |
 
-| 能力 | 说明 | 状态 |
+`tagtag/admin` 覆盖登录、工作台、数据看板、用户、角色、组织、系统设置与插件管理等常见后台场景，可直接作为产品起点。
+
+## 路线图
+
+| 方向 | 说明 | 状态 |
 | --- | --- | --- |
-| **tagtag/ui** | 运行时、组件库、设计令牌、门户与企业后台 | 已开源 |
-| **admin** | 基于 tagtag/ui 的开箱即用后台应用 | 开发中 |
 | **服务端基础框架** | Java / Rust / Go / Python，与前端共享权限、菜单与接口约定 | 规划中 |
 
 > 路线图不设日期，进展以仓库 Issues 与 Release 为准。欢迎参与讨论优先级。
